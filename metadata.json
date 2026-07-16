@@ -1,0 +1,6 @@
+{
+  "name": "MyTify",
+  "description": "A premium native music player inspired by Spotify with a clean iOS glassmorphism design, real-time Gemini recommendations, search, local playlists, lyrics, and seamless YouTube-powered streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
